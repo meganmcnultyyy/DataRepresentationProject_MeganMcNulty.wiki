@@ -3,6 +3,10 @@
 My name is Megan McNulty (G00386997) and this is my User Guide for my MERN CRUD Application for the module Data Representation and Querying. 
 
 ## All Assessments Page:
+Displaying from the URL's
+![image](https://user-images.githubusercontent.com/58346271/211001046-048be703-7426-4665-a693-08e4d3e91ec2.png)
+![image](https://user-images.githubusercontent.com/58346271/211001088-baa3404a-c111-4106-8429-68dff3d91a2b.png)
+
 ![image](https://user-images.githubusercontent.com/58346271/210997269-6eb8b48b-2b18-4d73-b588-6833c520026a.png)
 At the top is the navbar where users can select All Assessments which will all the All Assessments component to be displayed and New Assessments which will call the create component to be displayed. 
 Under this, it displays my All Assessments component. It displays to the user all of the assessments that are present in the Mongo DB that is connected.
