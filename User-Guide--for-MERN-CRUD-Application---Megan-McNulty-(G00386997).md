@@ -1,6 +1,7 @@
 # User Guide
 
 My name is Megan McNulty (G00386997) and this is my User Guide for my MERN CRUD Application for the module Data Representation and Querying. 
+I decided to go with a Study/Assessment Schedule to help students stay on top of when their assessments. With details on assessment title, module, overview of assessment and when the due date is. Users can add new assessments, edit and delete assessment stored in the Mongo Database that is connected. 
 
 ## All Assessments Page:
 Displaying from the URL's
