@@ -11,7 +11,7 @@ Displaying from the URL's
 ![image](https://user-images.githubusercontent.com/58346271/210997269-6eb8b48b-2b18-4d73-b588-6833c520026a.png)
 At the top is the navbar where users can select All Assessments which will all the All Assessments component to be displayed and New Assessments which will call the create component to be displayed. 
 Under this, it displays my All Assessments component. It displays to the user all of the assessments that are present in the Mongo DB that is connected.
-Each assessment listing is pulled from the assessment listing component which includes a bootstrap card with the heading, module, overview and due date inputs being displayed. 
+Each assessment listing is pulled from the assessment listing component which includes a bootstrap card with the heading, module, overview and due date inputs being displayed. Each API will include these JSON key value pairs
 This is also where assessment listing can be deleted and edited. Once delete is clicked it will call the deleteAssessment function.
 If the user wishes to click the edit button, the editAssessment component will be shown. 
 
